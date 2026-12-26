@@ -6,7 +6,7 @@ A smart, interactive, full-stack web application that helps users **optimize caf
 
 ## 🚀 Live Demo
 
-> **[View Live App (Original Deployment)](https://caffeine-efficiency-tracker.vercel.app/)**
+> **[View Live App](https://caffeine-efficiency-tracker.vercel.app/)**
 
 ---
 
@@ -116,9 +116,3 @@ cd ../frontend
 npm install
 npm start
 ```
-
----
-
-## 🙌 Credits
-
-Based on the original [caffeine_efficiency_tracker](https://github.com/CodeNameSS24/caffeine_efficiency_tracker) repository by Sankalp Sharma, maintained here with permission.
